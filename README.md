@@ -38,6 +38,17 @@ O banco de dados utilizado é o `gestao_residuos`, conforme definido no script S
 
 A tabela `consumo` possui uma chave estrangeira (`usuarioId`) que estabelece o relacionamento entre cada registro de consumo e seu respectivo usuário.
 
+## Diagrama de Classes 
+
+### Diagrama DER
+
+![Diagrama DER](./docs/diagramas/mer_der_conceitual.png)
+
+### Diagrama MER
+
+![Diagrama MER](./docs/diagramas/mer_der_logico.png)
+
+
 ### Classificação do consumo
 
 | Campo | Descrição |
@@ -98,5 +109,20 @@ backend_energia/
 
 7. Utilize o Postman ou outra ferramenta compatível para testar as rotas da API.
 
-> **Observação:** os comandos pressupõem uma implementação com Express e o driver `mysql2`. Ajuste-os conforme a estrutura desenvolvida.
+## Imagens dos Testes
 
+### Testes de Rotas e Usuários
+* **Teste da Rota Inicial:**
+  ![Testar Rotas](./docs/testes/verificação.png)
+
+* **Cadastrar:**
+  ![Cadastrar](./docs/testes/cadastrar.png)
+
+* **Listar:**
+  ![Listar](./docs/testes/listagem.png)
+
+* **Consumo Médio:**
+  ![Consumo Médio](./docs/testes/consumomedio.png)
+
+* **Testar Login:**
+  ![Testar Login](./docs/testes/testelogin.png)
